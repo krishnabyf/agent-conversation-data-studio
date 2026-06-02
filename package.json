@@ -1,0 +1,10 @@
+{
+  "name": "agent-conversation-data-studio",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "review": "node web/src/review.js data/sample_conversations.json",
+    "test": "node --check web/src/review.js"
+  }
+}
