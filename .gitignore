@@ -9,3 +9,4 @@ web/dist/
 coverage/
 *.class
 java-validator/out/
+n*.egg-info/n
