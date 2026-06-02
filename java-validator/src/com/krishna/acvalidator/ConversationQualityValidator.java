@@ -10,10 +10,10 @@ public class ConversationQualityValidator {
         String json = Files.readString(Path.of(file));
         int errors = 0;
 
-        errors += require(json.contains(""messages""), "Missing messages array");
-        errors += require(json.contains(""tool_call""), "No tool_call examples found");
-        errors += require(json.contains(""tool_result""), "No tool_result examples found");
-        errors += require(json.contains(""expected_outcome""), "Missing expected_outcome labels");
+        errors += require(json.contains("\"messages\""), "Missing messages array");
+        errors += require(json.contains("\"tool_call\""), "No tool_call examples found");
+        errors += require(json.contains("\"tool_result\""), "No tool_result examples found");
+        errors += require(json.contains("\"expected_outcome\""), "Missing expected_outcome labels");
         errors += require(json.contains("clarification_required"), "Missing clarification scenario");
         errors += require(json.contains("infeasible"), "Missing infeasible scenario");
 
