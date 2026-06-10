@@ -35,6 +35,14 @@ Open:
 - API docs: http://127.0.0.1:8000/docs
 - Health: http://127.0.0.1:8000/api/v1/health
 
+## Published Container
+
+```bash
+docker pull ghcr.io/krishnabyf/agent-conversation-data-studio:0.1.0
+docker run --rm -p 8000:8000 \
+  ghcr.io/krishnabyf/agent-conversation-data-studio:0.1.0
+```
+
 ## Generate A Conversation
 
 curl -X POST http://127.0.0.1:8000/api/v1/conversations   -H "Content-Type: application/json"   -d '{"scenario_type":"feasible","user_goal":"Schedule a sync with Maya and email her confirmation."}'
@@ -71,3 +79,7 @@ See docs/practice-from-scratch.md for a complete beginner-to-job workflow.
 ## Author
 
 Krishna Mankali
+
+## License
+
+MIT
